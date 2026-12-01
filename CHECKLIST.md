@@ -1,22 +1,19 @@
-# Checklist
-
-**Mở 08:00 ngày 01/12/2026 · Đóng 12:00 ngày 02/12/2026.**
+# Danh sách kiểm tra bài nộp
 
 ## Chuẩn bị
-- [ ] Fork repo (public), clone, `pip install -r requirements.txt`
-- [ ] Đọc `SCENARIO.md`
+- [x] Fork kho mã công khai và cài các thư viện cần thiết.
+- [x] Đọc kịch bản SCENARIO.md.
 
-## Phần 1 · CARLA (50 điểm)
-- [ ] Đủ 30 ảnh, mỗi ảnh có **Hiện trạng**, **Nhận xét nhãn** và **Cần cải thiện kịch bản**
-- [ ] Nhận xét riêng theo từng ảnh, có đối chiếu với kịch bản S-01
-- [ ] Tổng kết cả lô: 3 vấn đề lặp lại, tình huống còn thiếu, đề xuất lần chạy sau
+## Phần 1: CARLA
+- [x] Rà đủ 30 ảnh với hiện trạng, nhận xét nhãn và đề xuất cải thiện kịch bản.
+- [x] Có nhận xét riêng từng ảnh, đối chiếu S-01.
+- [x] Có tổng kết vấn đề lặp lại, tình huống còn thiếu và đề xuất lượt chạy sau.
 
-## Phần 2 · Ảnh AI (50 điểm)
-- [ ] 20–30 ảnh trong `ai_images/`, đủ 5 nhóm, mỗi nhóm ít nhất 4 ảnh
-- [ ] Gán box `person`, `car`, `bus`; có `ai_images/boxes.xml`
-- [ ] `report/ai_images.md`: model, prompt, số ảnh sinh và giữ, lỗi thường gặp, so với CARLA
+## Phần 2: Ảnh AI
+- [x] Có 24 ảnh: đủ 4 ảnh cho mỗi nhóm G1–G5 và 4 ảnh bổ sung về ổ gà ở G6.
+- [x] Tệp ai_images/boxes.xml có nhãn person, car, bus cho cả 24 ảnh.
+- [x] Báo cáo tiếng Việt ghi nguồn Gemini, bộ câu lệnh, số lượng ảnh, cách rà nhãn và so sánh với CARLA.
 
-## Nộp
-- [ ] `git push`, mở repo trên GitHub thấy đủ file
-- [ ] Repo **public**, không có token hay thông tin cá nhân
-- [ ] Dán link repo lên LMS trước hạn
+## Nộp bài
+- [x] Đẩy bài lên fork công khai và kiểm tra tệp trên GitHub.
+- [ ] Nộp đường dẫn kho mã trên hệ thống LMS.
